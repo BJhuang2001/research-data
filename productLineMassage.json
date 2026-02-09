@@ -1,0 +1,3247 @@
+{
+  "productLine": [
+    {
+      "productLineNumber": "1306912678014353408",
+      "productLineRatio": 0.8,
+      "workSpace": [
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 0.47,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 0.38,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 0.35,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 0.35,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 0.3,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "切割工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "切割长度",
+          "processNumber": "PO-02",
+          "setupTime": 20.0,
+          "sharedWorkSpace": true,
+          "unit": "m/min",
+          "workSpaceNumber": "1315697212071608320"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "除锈工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-04",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1315698877386457088"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 300000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "打磨工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-03",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1315699335366705152"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 300.0,
+              "widthLower": 6.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 150.0,
+              "widthLower": 31.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "MO-02",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315699789676937216"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 800.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 800.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "切割工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "长度",
+          "processNumber": "AO-0301",
+          "setupTime": 20.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315700559444967424"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0508",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315701108911374336"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 0.5,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 0.2,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 0.1,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 0.05,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "钻孔工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "开孔数量",
+          "processNumber": "PO-04",
+          "setupTime": 7.0,
+          "sharedWorkSpace": false,
+          "unit": "个/min",
+          "workSpaceNumber": "1315701115349630976"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 0.5,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 0.2,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 0.1,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 0.05,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "钻孔工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "开孔数量",
+          "processNumber": "PO-06",
+          "setupTime": 7.0,
+          "sharedWorkSpace": false,
+          "unit": "个/min",
+          "workSpaceNumber": "1315701426390827008"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "钻孔工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0105",
+          "setupTime": 7.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315701788950659072"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "净重",
+          "processNumber": "AO-0101",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315702147983081472"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0201",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315702429626400768"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0506",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315702500254285824"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0202",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315702658064973824"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0502",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315702912986382336"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0204",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315702984646066176"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "净重",
+          "processNumber": "AO-0401",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315703196810739712"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0303",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315703363475603456"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0505",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315703578387546112"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "铆工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0507",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315703800782127104"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0203",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315704381168943104"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0102",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315704459589844992"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0206",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315704657644879872"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铆工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "MO-01",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1315705575148879872"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0304",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315705629876158464"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0402",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315705992817672192"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0510",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315706435614539776"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "焊工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/电渣焊",
+          "processNumber": "AO-0205",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315706622189764608"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0306",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315706733041025024"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0208",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315707023614017536"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0104",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315707447423270912"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0302",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315707918774960128"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0103",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315707939012476928"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0207",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315708131627499520"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0305",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315708299684872192"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0509",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1315708348359770112"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0503",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316094729481355264"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "除锈工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "总表面积",
+          "processNumber": "PO-05",
+          "setupTime": 15.0,
+          "sharedWorkSpace": true,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316095204876353536"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "切割工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0504",
+          "setupTime": 15.0,
+          "sharedWorkSpace": true,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316096965754224640"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 6,
+            "jobType": "喷漆工",
+            "maxNumber": 6,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-05",
+          "setupTime": 15.0,
+          "sharedWorkSpace": true,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1318595532360253440"
+        }
+      ]
+    },
+    {
+      "productLineNumber": "1316408110717337600",
+      "productLineRatio": 0.8,
+      "workSpace": [
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 6,
+            "jobType": "喷漆工",
+            "maxNumber": 6,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-05",
+          "setupTime": 15.0,
+          "sharedWorkSpace": true,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316840282485948416"
+        }
+      ]
+    },
+    {
+      "productLineNumber": "1316822954989846528",
+      "productLineRatio": 0.8,
+      "workSpace": [
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 0.45,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 0.38,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 0.35,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 0.35,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 0.3,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "切割工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "切割长度",
+          "processNumber": "PO-02",
+          "setupTime": 20.0,
+          "sharedWorkSpace": false,
+          "unit": "m/min",
+          "workSpaceNumber": "1316825901165445120"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 0.5,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 0.2,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 0.1,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 0.05,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "钻孔工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "开孔数量",
+          "processNumber": "PO-04",
+          "setupTime": 7.0,
+          "sharedWorkSpace": false,
+          "unit": "个/min",
+          "workSpaceNumber": "1316829920772489216"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "除锈工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-04",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316830712275402752"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 0.5,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 0.2,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 0.1,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 0.05,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "钻孔工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "开孔数量",
+          "processNumber": "PO-06",
+          "setupTime": 7.0,
+          "sharedWorkSpace": false,
+          "unit": "个/min",
+          "workSpaceNumber": "1316831209535307776"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0101",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316840910884962304"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0102",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316842176214204416"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0103",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316842685868277760"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0104",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316843189801320448"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "钻孔工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0105",
+          "setupTime": 7.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316843779084255232"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0201",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316844257520123904"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0202",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316844662069133312"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "焊工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0203",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316845534190764032"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0204",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316846008805621760"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "除锈工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "总表面积",
+          "processNumber": "PO-05",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316846356291125248"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 400.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "焊工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/电渣焊",
+          "processNumber": "AO-0205",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316846467201105920"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0206",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316847043490086912"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0207",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316847406641315840"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0208",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316847720626913280"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 300000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 300000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "打磨工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-03",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316847854613954560"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 800.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 800.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "切割工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "长度",
+          "processNumber": "AO-0301",
+          "setupTime": 20.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316848467875725312"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0302",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316848962430304256"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 300.0,
+              "widthLower": 6.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 150.0,
+              "widthLower": 31.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "焊工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "MO-02",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316849250537046016"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0303",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316849564564586496"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0304",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316850039691149312"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0305",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316850443963334656"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0306",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316850767398699008"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "焊工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0508",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316850825523363840"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0401",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316851226188447744"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 1500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 1400.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 1300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 1200.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 1100.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 3,
+            "jobType": "焊工",
+            "maxNumber": 3,
+            "minNumber": 2
+          },
+          "key": "焊缝总长度/埋弧焊",
+          "processNumber": "AO-0402",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316851706977320960"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "焊工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0502",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316852431316844544"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0503",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316852811182374912"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 5,
+            "jobType": "铆工",
+            "maxNumber": 5,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "MO-01",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316853265731682304"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0505",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316854118672760832"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 6,
+            "jobType": "喷漆工",
+            "maxNumber": 6,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-05",
+          "setupTime": 15.0,
+          "sharedWorkSpace": true,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316855646938726400"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 40.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 35.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 30.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 25.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 20.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "铆工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "净重",
+          "processNumber": "AO-0507",
+          "setupTime": 150.0,
+          "sharedWorkSpace": false,
+          "unit": "kg/min",
+          "workSpaceNumber": "1316856388655251456"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 2500.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 2500.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "矫正工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0509",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316857051736965120"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 440.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 440.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 1,
+            "jobType": "铣工",
+            "maxNumber": 1,
+            "minNumber": 1
+          },
+          "key": "长度",
+          "processNumber": "AO-0510",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1316857425575280640"
+        },
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 400.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 350.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 300.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 250.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 200.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 2,
+            "jobType": "焊工",
+            "maxNumber": 2,
+            "minNumber": 1
+          },
+          "key": "焊缝总长度/气体保护焊",
+          "processNumber": "AO-0506",
+          "setupTime": 15.0,
+          "sharedWorkSpace": false,
+          "unit": "mm/min",
+          "workSpaceNumber": "1364970735549808640"
+        }
+      ]
+    },
+    {
+      "productLineNumber": "1316842605752877056",
+      "productLineRatio": 0.8,
+      "workSpace": [
+        {
+          "efficiencyData": [
+            {
+              "efficiency": 100000.0,
+              "widthLower": 6.0,
+              "widthUpper": 10.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 11.0,
+              "widthUpper": 20.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 21.0,
+              "widthUpper": 30.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 31.0,
+              "widthUpper": 40.0
+            },
+            {
+              "efficiency": 100000.0,
+              "widthLower": 41.0,
+              "widthUpper": 50.0
+            }
+          ],
+          "job": {
+            "defaultNumber": 6,
+            "jobType": "喷漆工",
+            "maxNumber": 6,
+            "minNumber": 1
+          },
+          "key": "油漆面积",
+          "processNumber": "MO-05",
+          "setupTime": 15.0,
+          "sharedWorkSpace": true,
+          "unit": "㎜²/min",
+          "workSpaceNumber": "1316855581016850432"
+        }
+      ]
+    }
+  ]
+}

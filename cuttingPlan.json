@@ -1,0 +1,171 @@
+{
+  "cuttingPlan" : {
+    "planNumber" : "2",
+    "planner" : "",
+    "planDate" : null,
+    "planStartDate" : "2025-07-17",
+    "planEndDate" : "2025-08-17",
+    "cuttingPlanDetails" : [ {
+      "cuttingSchemeNumber" : "20250424-62190776-7",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-17",
+      "endDate" : "2025-07-17"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-11",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-17",
+      "endDate" : "2025-07-17"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-1",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-18",
+      "endDate" : "2025-07-18"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-3",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-18",
+      "endDate" : "2025-07-18"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-8",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-19",
+      "endDate" : "2025-07-19"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-6",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-20",
+      "endDate" : "2025-07-20"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-2",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-21",
+      "endDate" : "2025-07-21"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-4",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-21",
+      "endDate" : "2025-07-21"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-9",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-22",
+      "endDate" : "2025-07-22"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-5",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-23",
+      "endDate" : "2025-07-23"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-18",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-23",
+      "endDate" : "2025-07-23"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-21",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-24",
+      "endDate" : "2025-07-24"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-17",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-25",
+      "endDate" : "2025-07-25"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-12",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-26",
+      "endDate" : "2025-07-26"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-13",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-27",
+      "endDate" : "2025-07-27"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-19",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-24",
+      "endDate" : "2025-07-24"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-15",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-26",
+      "endDate" : "2025-07-26"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-10",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-17",
+      "endDate" : "2025-07-17"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-14",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-17",
+      "endDate" : "2025-07-17"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-20",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-18",
+      "endDate" : "2025-07-18"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-16",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-28",
+      "endDate" : "2025-07-28"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-28",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-19",
+      "endDate" : "2025-07-19"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-31",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-19",
+      "endDate" : "2025-07-19"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-29",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-20",
+      "endDate" : "2025-07-20"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-22",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-21",
+      "endDate" : "2025-07-21"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-23",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-22",
+      "endDate" : "2025-07-22"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-24",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-29",
+      "endDate" : "2025-07-29"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-25",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-23",
+      "endDate" : "2025-07-23"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-27",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-30",
+      "endDate" : "2025-07-30"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-26",
+      "productionLine" : "1316822954989846528",
+      "startDate" : "2025-07-24",
+      "endDate" : "2025-07-24"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-30",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-07-31",
+      "endDate" : "2025-07-31"
+    }, {
+      "cuttingSchemeNumber" : "20250424-62190776-32",
+      "productionLine" : "1306912678014353408",
+      "startDate" : "2025-08-01",
+      "endDate" : "2025-08-01"
+    } ]
+  }
+
+}

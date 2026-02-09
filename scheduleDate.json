@@ -1,0 +1,18 @@
+{
+  "scheduleDate": {
+    "productLineWorkHours": [{
+      "productLine": "1306912678014353408",
+      "workHours": 15.0
+    }, {
+      "productLine": "1316408110717337600",
+      "workHours": 15.0
+    }, {
+      "productLine": "1316822954989846528",
+      "workHours": 15.0
+    }, {
+      "productLine": "1316842605752877056",
+      "workHours": 15.0
+    }],
+    "scheduleStartTime": "2025-07-17 08:00:00"
+  }
+}

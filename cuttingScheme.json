@@ -1,0 +1,2058 @@
+{
+  "cuttingScheme":
+  [
+    {
+      "cuttingLength": "104.212",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-2-1",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-2-2",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "6"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "39",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-17",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "84.932",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "30",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-16",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "71.734",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "14",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-15",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "76.21",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "9",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-14",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "69.191",
+      "cuttingParts": [
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "890",
+      "material": "Q355B",
+      "nonCuttingLength": "10",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-19",
+      "thickness": "22",
+      "weight": "129.1105",
+      "width": "840"
+    },
+    {
+      "cuttingLength": "76.251",
+      "cuttingParts": [
+        {
+          "category": "D1-H-2-1",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-2-2",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-2-1",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-2-2",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-8",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-8",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-8",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-7",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "8160",
+      "material": "Q355B",
+      "nonCuttingLength": "66",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-18",
+      "thickness": "30",
+      "weight": "4054.7448",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "84.782",
+      "cuttingParts": [
+        {
+          "category": "D1-P-11",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-11",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "450",
+      "material": "Q355B",
+      "nonCuttingLength": "17",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-20",
+      "thickness": "20",
+      "weight": "39.564",
+      "width": "560"
+    },
+    {
+      "cuttingLength": "76.21",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "1"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "9",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-24",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "89.299",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "22",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-23",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "66.211",
+      "cuttingParts": [
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "1"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1620",
+      "material": "Q355B-Z15",
+      "nonCuttingLength": "13",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-22",
+      "thickness": "40",
+      "weight": "1078.4016",
+      "width": "2120"
+    },
+    {
+      "cuttingLength": "72.826",
+      "cuttingParts": [
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1530",
+      "material": "Q355B",
+      "nonCuttingLength": "29",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-21",
+      "thickness": "12",
+      "weight": "148.4498",
+      "width": "1030"
+    },
+    {
+      "cuttingLength": "76.211",
+      "cuttingParts": [
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-3[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-3[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-3[3]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-2[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-2[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "1"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1620",
+      "material": "Q355B-Z15",
+      "nonCuttingLength": "13",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-1",
+      "thickness": "40",
+      "weight": "1078.4016",
+      "width": "2120"
+    },
+    {
+      "cuttingLength": "76.251",
+      "cuttingParts": [
+        {
+          "category": "D1-H-2-1",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-2-2",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "8"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-8",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-2H-22-2",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-2H-22-1",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-21",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-9",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6070",
+      "material": "Q355B",
+      "nonCuttingLength": "66",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-28",
+      "thickness": "30",
+      "weight": "3016.2133",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "69.299",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-3[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-3[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-3[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-3[2]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "22",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-2",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "84.212",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "39",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-27",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "76.21",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-3[3]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-3[3]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "9",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-3",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "104.932",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "30",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-26",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "71.734",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "14",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-4",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "101.734",
+      "cuttingParts": [
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-3-1",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-3-2",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6490",
+      "material": "Q355B",
+      "nonCuttingLength": "14",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-25",
+      "thickness": "30",
+      "weight": "3224.9135",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "109.191",
+      "cuttingParts": [
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1340",
+      "material": "Q355B",
+      "nonCuttingLength": "10",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-29",
+      "thickness": "22",
+      "weight": "161.9926",
+      "width": "700"
+    },
+    {
+      "cuttingLength": "104.782",
+      "cuttingParts": [
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-13",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "450",
+      "material": "Q355B",
+      "nonCuttingLength": "17",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-9",
+      "thickness": "22",
+      "weight": "65.2806",
+      "width": "840"
+    },
+    {
+      "cuttingLength": "74.932",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "30",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-5",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "104.212",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "39",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-6",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "86.251",
+      "cuttingParts": [
+        {
+          "category": "D1-H-2-1",
+          "name": "D1-1PZ-2[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-2-2",
+          "name": "D1-1PZ-2[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-2-1",
+          "name": "D1-1PZ-2[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-2-2",
+          "name": "D1-1PZ-2[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "8"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "8"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-6",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-15",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "8"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-2[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-2[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-3[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-3[3]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-8",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-8",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-5",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-4",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-3[3]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-3[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-3[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-2[2]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-2[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-2",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-3[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-PX-1",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "8630",
+      "material": "Q355B",
+      "nonCuttingLength": "66",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-7",
+      "thickness": "30",
+      "weight": "4288.2901",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "109.191",
+      "cuttingParts": [
+        {
+          "category": "D1-P-12",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "450",
+      "material": "Q355B",
+      "nonCuttingLength": "10",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-8",
+      "thickness": "25",
+      "weight": "49.455",
+      "width": "560"
+    },
+    {
+      "cuttingLength": "72.826",
+      "cuttingParts": [
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-20[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-22[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-21[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-23[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-29[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-22[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-29[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-26[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-27[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-28[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-28[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-P-22",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "8"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1420",
+      "material": "Q355B",
+      "nonCuttingLength": "29",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-31",
+      "thickness": "12",
+      "weight": "185.932",
+      "width": "1390"
+    },
+    {
+      "cuttingLength": "104.782",
+      "cuttingParts": [
+        {
+          "category": "D1-P-1002",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-23",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "8"
+        }
+      ],
+      "isOffCut": false,
+      "length": "690",
+      "material": "Q345B",
+      "nonCuttingLength": "17",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-30",
+      "thickness": "16",
+      "weight": "49.3985",
+      "width": "570"
+    },
+    {
+      "cuttingLength": "79.299",
+      "cuttingParts": [
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-H-1-1",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-H-1-2",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "2"
+        }
+      ],
+      "isOffCut": false,
+      "length": "6470",
+      "material": "Q355B",
+      "nonCuttingLength": "22",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-13",
+      "thickness": "30",
+      "weight": "3214.9754",
+      "width": "2110"
+    },
+    {
+      "cuttingLength": "76.211",
+      "cuttingParts": [
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-10[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-11[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-11[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-12[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-13[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-14[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-15[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-16[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-14[2]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-18[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-19[1]",
+          "quantity": "1"
+        },
+        {
+          "category": "D1-P-1",
+          "name": "D1-1PZ-19[2]",
+          "quantity": "1"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1620",
+      "material": "Q355B-Z15",
+      "nonCuttingLength": "13",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-12",
+      "thickness": "40",
+      "weight": "1078.4016",
+      "width": "2120"
+    },
+    {
+      "cuttingLength": "70.119",
+      "cuttingParts": [
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-9[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-30[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-7[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-5[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-4[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-3[3]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-3[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-3[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-2[2]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-2[1]",
+          "quantity": "4"
+        },
+        {
+          "category": "D1-E-1",
+          "name": "D1-1PZ-1[1]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "1530",
+      "material": "Q355B",
+      "nonCuttingLength": "20",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-11",
+      "thickness": "12",
+      "weight": "148.4498",
+      "width": "1030"
+    },
+    {
+      "cuttingLength": "80.119",
+      "cuttingParts": [
+        {
+          "category": "D1-P-24",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "2"
+        },
+        {
+          "category": "D1-P-25",
+          "name": "D1-2PZ-2[1]",
+          "quantity": "1"
+        }
+      ],
+      "isOffCut": false,
+      "length": "460",
+      "material": "Q345B",
+      "nonCuttingLength": "20",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-32",
+      "thickness": "6",
+      "weight": "2.3833",
+      "width": "110"
+    },
+    {
+      "cuttingLength": "82.826",
+      "cuttingParts": [
+        {
+          "category": "D1-P-11",
+          "name": "D1-1PZ-6[1]",
+          "quantity": "4"
+        }
+      ],
+      "isOffCut": false,
+      "length": "450",
+      "material": "Q355B",
+      "nonCuttingLength": "29",
+      "schemeBatch": "notNull",
+      "schemeNumber": "20250424-62190776-10",
+      "thickness": "20",
+      "weight": "39.564",
+      "width": "560"
+    }
+  ]
+}
